@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes, viewport-fit=cover"/>
+  <title>MOJ Tech — مَوْج تِك | المنصة الرسمية لمنظومة التطبيقات الذكية</title>
+  <meta name="description" content="MOJ Tech (مَوْج تِك) — مبادرة آل حسين جمّول للحلول الذكية. الدليل الرسمي الموثّق لتطبيقات صلخد الذكي، القريّا الذكي، وعرمان الذكي."/>
+  <meta name="theme-color" content="#0A0F1A"/>
+  <meta name="mobile-web-app-capable" content="yes"/>
+  <meta name="apple-mobile-web-app-capable" content="yes"/>
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"/>
+  <meta name="apple-mobile-web-app-title" content="MOJ Tech"/>
+  <meta property="og:type" content="website"/>
+  <meta property="og:locale" content="ar_SY"/>
+  <meta property="og:url" content="https://moj-tech.github.io/"/>
+  <meta property="og:title" content="MOJ Tech — مَوْج تِك | المنصة الأم الموثّقة"/>
+  <meta property="og:description" content="مبادرة آل حسين جمّول للحلول الذكية — الدليل الرسمي الوحيد للفروع والروابط المعتمدة."/>
+  <meta property="og:image" content="https://moj-tech.github.io/icon-512.png"/>
+  <link rel="icon" type="image/png" href="./favicon.png"/>
+  <link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png"/>
+  <link rel="manifest" href="./manifest.json"/>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@600;700;800;900&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="./styles.css?v=1.0.0"/>
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a href="#top" class="brand-mini">
+        <img src="./icon-192.png" alt="MOJ Tech"/>
+        <div>
+          <div class="brand-mini-title">MOJ TECH</div>
+          <div class="brand-mini-sub">مَوْج تِك للحلول الذكية</div>
+        </div>
+      </a>
+      <nav class="nav-links" aria-label="التنقل الرئيسي">
+        <a href="#branches">الفروع الموثّقة</a>
+        <a href="#verify">تحقّق من الرابط</a>
+        <a href="#charter">ميثاقنا</a>
+        <a href="#contact">تواصل معنا</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top" class="container">
+    <section class="hero">
+      <div class="hero-logo-wrap">
+        <img src="./logo.png" alt="شعار MOJ Tech — مَوْج تِك"/>
+      </div>
+      <div class="pill-badge">✓ المرجع الرسمي الوحيد للفروع المعتمدة</div>
+      <h1>MOJ Tech — مَوْج تِك</h1>
+      <div class="hero-family">مبادرة آل حسين جمّول للحلول الذكية</div>
+      <p class="hero-desc">
+        المنصة الأم والسجل الرسمي الموثّق لمنظومة التطبيقات الذكية والخدمات المجتمعية المجانية — بإدارة وتطوير
+        <strong>مناف جمّول</strong> و<strong>عمر جمّول</strong>.
+      </p>
+      <div class="hero-actions">
+        <a href="#branches" class="btn btn-gold">استعرض الفروع الموثّقة</a>
+        <a href="#verify" class="btn btn-ghost">تحقّق من رابط أو قناة</a>
+      </div>
+    </section>
+
+    <section class="dedication" aria-label="إهداء رسمي">
+      <span class="dedication-label">الأصل والرسالة</span>
+      <p>«تُهدى هذه المنظومة الخدمية المجانية عن روح الوالد <strong>حسين جمّول</strong> — رحمه الله — لتبقى أثراً طيباً وخدمةً دائمة لأهلنا.»</p>
+    </section>
+
+    <section id="verify" class="section">
+      <div class="verifier-card">
+        <div class="section-head" style="margin-bottom:4px;">
+          <h2 class="section-title">أداة التحقق الفوري من الروابط</h2>
+          <span class="section-sub">تأكّد قبل الاستخدام أن التطبيق أو القناة رسمية</span>
+        </div>
+        <p class="section-sub">الصق رابط أي تطبيق أو قناة تليغرام أو أدخل رمز التوثيق (مثل MOJ-001) للتحقق من تبعيته لمنظومة MOJ Tech.</p>
+        <form class="verifier-form" onsubmit="verifyLinkInput(event)">
+          <input id="verify-input" class="verifier-input" type="text" placeholder="مثال: https://salkhad-smart.github.io أو @qurayya_smart أو MOJ-001" autocomplete="off"/>
+          <button type="submit" class="btn btn-gold">تحقّق الآن</button>
+        </form>
+        <div class="verifier-chips">
+          <button type="button" class="chip-btn" onclick="fillVerifyExample('MOJ-001')">MOJ-001</button>
+          <button type="button" class="chip-btn" onclick="fillVerifyExample('MOJ-002')">MOJ-002</button>
+          <button type="button" class="chip-btn" onclick="fillVerifyExample('https://salkhad-smart.github.io')">صلخد الذكي</button>
+          <button type="button" class="chip-btn" onclick="fillVerifyExample('https://qurayya-smart.github.io')">القريّا الذكي</button>
+        </div>
+        <div id="verify-result" class="verify-result" role="status" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <section id="branches" class="section">
+      <div class="section-head">
+        <h2 class="section-title">الدليل الرسمي للفروع المعتمدة</h2>
+        <span class="section-sub">الروابط الحصرية والوحيدة التابعة لـ MOJ Tech</span>
+      </div>
+      <div class="branches-grid">
+        <article class="branch-card">
+          <div class="branch-top">
+            <span class="branch-id">MOJ-001</span>
+            <span class="status-pill status-active">نشط وموثّق ✓</span>
+          </div>
+          <div>
+            <h3 class="branch-name">صلخد الذكي</h3>
+            <div class="branch-loc">مدينة صلخد — السويداء</div>
+          </div>
+          <p class="branch-desc">الدليل الخدمي اليومي الشامل لمدينة صلخد: الصيدليات المناوبة، نبض المدينة، المواصلات، السوق المجاني، وأرقام الطوارئ.</p>
+          <div class="branch-links">
+            <a class="link-btn primary" href="https://salkhad-smart.github.io" target="_blank" rel="noopener">فتح التطبيق ↗</a>
+            <a class="link-btn" href="https://t.me/salkhad_smart" target="_blank" rel="noopener">تليغرام</a>
+            <a class="link-btn" href="https://www.facebook.com/share/1F5ZQKGcPS/" target="_blank" rel="noopener">فيسبوك</a>
+            <a class="link-btn" href="https://github.com/salkhad-smart/salkhad-smart.github.io/releases/download/v1.0/salkhad-smart.apk" target="_blank" rel="noopener">تحميل APK</a>
+          </div>
+        </article>
+
+        <article class="branch-card">
+          <div class="branch-top">
+            <span class="branch-id">MOJ-002</span>
+            <span class="status-pill status-active">نشط وموثّق ✓</span>
+          </div>
+          <div>
+            <h3 class="branch-name">القريّا الذكي</h3>
+            <div class="branch-loc">بلدة القريّا — السويداء</div>
+          </div>
+          <p class="branch-desc">المنصة الخدمية اليومية لأهالي القريّا: الصيدليات المناوبة، دليل المهن والأطباء، المواصلات، والإشعارات الفورية.</p>
+          <div class="branch-links">
+            <a class="link-btn primary" href="https://qurayya-smart.github.io" target="_blank" rel="noopener">فتح التطبيق ↗</a>
+            <a class="link-btn" href="https://t.me/qurayya_smart" target="_blank" rel="noopener">تليغرام</a>
+          </div>
+        </article>
+
+        <article class="branch-card">
+          <div class="branch-top">
+            <span class="branch-id">MOJ-003</span>
+            <span class="status-pill status-soon">قيد الإطلاق ⏳</span>
+          </div>
+          <div>
+            <h3 class="branch-name">عرمان الذكي</h3>
+            <div class="branch-loc">بلدة عرمان — السويداء</div>
+          </div>
+          <p class="branch-desc">الفرع الثالث ضمن منظومة MOJ Tech — محجوز رسمياً وقيد التجهيز، وستُنشر روابطه المعتمدة هنا فور الإطلاق.</p>
+          <div class="branch-links">
+            <a class="link-btn" href="https://wa.me/963943805966?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%D8%8C%20%D8%A3%D8%B3%D8%AA%D9%81%D8%B3%D8%B1%20%D8%B9%D9%86%20%D8%A5%D8%B7%D9%84%D8%A7%D9%82%20%D8%B9%D8%B1%D9%85%D8%A7%D9%86%20%D8%A7%D9%84%D8%B0%D9%83%D9%8A" target="_blank" rel="noopener">استفسر عبر واتساب</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="charter" class="section">
+      <div class="section-head">
+        <h2 class="section-title">ميثاق MOJ للبلدات الذكية</h2>
+        <span class="section-sub">معايير ثابتة في كل تطبيق نطلقه</span>
+      </div>
+      <div class="charter-grid">
+        <div class="charter-item">
+          <div class="charter-num">01</div>
+          <h3>مجاني بالكامل 100%</h3>
+          <p>مفتوح لجميع الأهالي بدون اشتراكات مالية وبدون أكواد دعوة مغلقة أو قيود وصول.</p>
+        </div>
+        <div class="charter-item">
+          <div class="charter-num">02</div>
+          <h3>خصوصية وأمان</h3>
+          <p>لا نجمع بيانات شخصية حساسة، وتعمل تطبيقاتنا ببنية سحابية محمية وسريعة.</p>
+        </div>
+        <div class="charter-item">
+          <div class="charter-num">03</div>
+          <h3>إشراف محلي موثّق</h3>
+          <p>كل فرع يُدار بمتابعة يومية دقيقة لضمان صحة المناوبات والخدمات والأرقام.</p>
+        </div>
+        <div class="charter-item">
+          <div class="charter-num">04</div>
+          <h3>أثر مجتمعي مستدام</h3>
+          <p>مبادرة خدمية خالصة عن روح الوالد حسين جمّول — رحمه الله — لخدمة الناس.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <div class="dual-grid">
+        <div class="panel-card">
+          <h3>اطلب تفعيل بلدتك ضمن MOJ Tech</h3>
+          <p>إذا كنت ترغب بضمّ بلدتك إلى المنظومة الرسمية وبإشراف محلي منظّم، تواصل مباشرة مع إدارة MOJ Tech.</p>
+          <div class="contact-row">
+            <a class="btn btn-gold" href="https://wa.me/963943805966?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D8%A5%D8%AF%D8%A7%D8%B1%D8%A9%20MOJ%20Tech%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D8%A8%D8%A7%D9%84%D8%AA%D9%88%D8%A7%D8%B5%D9%84%20%D8%A8%D8%AE%D8%B5%D9%88%D8%B5%20%D8%AA%D9%81%D8%B9%D9%8A%D9%84%20%D9%81%D8%B1%D8%B9%20%D8%B0%D9%83%D9%8A%20%D9%84%D8%A8%D9%84%D8%AF%D8%AA%D9%8A." target="_blank" rel="noopener">تواصل عبر واتساب</a>
+            <button type="button" class="btn btn-ghost" onclick="copyOfficialPhone()">نسخ الرقم: 0943805966</button>
+          </div>
+        </div>
+
+        <div class="panel-card legal">
+          <h3>بيان حقوق الملكية وإخلاء المسؤولية</h3>
+          <p>
+            جميع الحقوق الفكرية والبرمجية لمنظومة <strong>MOJ Tech (مَوْج تِك)</strong> وفروعها المدرجة أعلاه محفوظة لإدارتها
+            (<strong>مناف جمّول</strong> و<strong>عمر جمّول</strong>). أي تطبيق أو موقع أو قناة أو صفحة تستخدم أسماءً مشابهة
+            وغير مدرجة في هذا الدليل الرسمي <strong>لا تتبع لنا ولا نتحمّل أي مسؤولية قانونية أو تقنية عنها</strong>.
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <strong>MOJ Tech — مَوْج تِك</strong> · مبادرة آل حسين جمّول للحلول الذكية<br/>
+      جميع الحقوق محفوظة © 2026 · السجل الرسمي المعتمد: moj-tech.github.io
+    </div>
+  </footer>
+
+  <div id="moj-toast" class="toast" role="status" aria-live="polite"></div>
+  <script src="./app.js?v=1.0.0" defer></script>
+</body>
+</html>

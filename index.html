@@ -4,7 +4,7 @@
   <meta charset="utf-8"/>
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes, viewport-fit=cover"/>
   <title>MOJ Tech — مَوْج تِك | المنصة الرسمية لمنظومة التطبيقات الذكية</title>
-  <meta name="description" content="MOJ Tech (مَوْج تِك) — مبادرة آل حسين جمّول للحلول الذكية. الدليل الرسمي الموثّق لتطبيقات صلخد الذكي، القريّا الذكي، وعرمان الذكي."/>
+  <meta name="description" content="MOJ Tech (مَوْج تِك) — مبادرة آل حسين جمّول للحلول الذكية. الدليل الرسمي الموثّق لتطبيقات صلخد الذكي، القريّا الذكي، عرمان الذكي، وبوابة وصّلّي للشركاء."/>
   <meta name="theme-color" content="#0A0F1A"/>
   <meta name="mobile-web-app-capable" content="yes"/>
   <meta name="apple-mobile-web-app-capable" content="yes"/>
@@ -14,7 +14,7 @@
   <meta property="og:locale" content="ar_SY"/>
   <meta property="og:url" content="https://moj-tech.github.io/"/>
   <meta property="og:title" content="MOJ Tech — مَوْج تِك | المنصة الأم الموثّقة"/>
-  <meta property="og:description" content="مبادرة آل حسين جمّول للحلول الذكية — الدليل الرسمي الوحيد للفروع والروابط المعتمدة."/>
+  <meta property="og:description" content="مبادرة آل حسين جمّول للحلول الذكية — الدليل الرسمي الوحيد للفروع والروابط المعتمدة وبوابة وصّلّي للشركاء."/>
   <meta property="og:image" content="https://moj-tech.github.io/icon-512.png"/>
   <link rel="icon" type="image/png" href="./favicon.png"/>
   <link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png"/>
@@ -22,7 +22,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com"/>
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
   <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@600;700;800;900&display=swap" rel="stylesheet"/>
-  <link rel="stylesheet" href="./styles.css?v=1.0.1"/>
+  <link rel="stylesheet" href="./styles.css?v=1.0.2"/>
 </head>
 <body>
   <header class="topbar">
@@ -36,6 +36,7 @@
       </a>
       <nav class="nav-links" aria-label="التنقل الرئيسي">
         <a href="#branches">الفروع الموثّقة</a>
+        <a href="#partners">وصّلّي للشركاء</a>
         <a href="#verify">تحقّق من الرابط</a>
         <a href="#charter">ميثاقنا</a>
         <a href="#contact">تواصل معنا</a>
@@ -57,6 +58,7 @@
       </p>
       <div class="hero-actions">
         <a href="#branches" class="btn btn-gold">استعرض الفروع الموثّقة</a>
+        <a href="#partners" class="btn btn-ghost">بوابة وصّلّي للشركاء</a>
         <a href="#verify" class="btn btn-ghost">تحقّق من رابط أو قناة</a>
       </div>
     </section>
@@ -72,15 +74,16 @@
           <h2 class="section-title">أداة التحقق الفوري من الروابط</h2>
           <span class="section-sub">تأكّد قبل الاستخدام أن التطبيق أو القناة رسمية</span>
         </div>
-        <p class="section-sub">الصق رابط أي تطبيق أو قناة تليغرام أو أدخل رمز التوثيق (مثل MOJ-001) للتحقق من تبعيته لمنظومة MOJ Tech.</p>
+        <p class="section-sub">الصق رابط أي تطبيق أو بوابة شركاء أو قناة تليغرام أو أدخل رمز التوثيق (مثل MOJ-001) للتحقق من تبعيته لمنظومة MOJ Tech.</p>
         <form class="verifier-form" onsubmit="verifyLinkInput(event)">
-          <input id="verify-input" class="verifier-input" type="text" placeholder="مثال: https://salkhad-smart.github.io أو @qurayya_smart أو MOJ-001" autocomplete="off"/>
+          <input id="verify-input" class="verifier-input" type="text" placeholder="مثال: https://salkhad-smart.github.io/partners/ أو @qurayya_smart أو MOJ-001" autocomplete="off"/>
           <button type="submit" class="btn btn-gold">تحقّق الآن</button>
         </form>
         <div class="verifier-chips">
           <button type="button" class="chip-btn" onclick="fillVerifyExample('MOJ-001')">MOJ-001</button>
           <button type="button" class="chip-btn" onclick="fillVerifyExample('MOJ-002')">MOJ-002</button>
           <button type="button" class="chip-btn" onclick="fillVerifyExample('https://salkhad-smart.github.io')">صلخد الذكي</button>
+          <button type="button" class="chip-btn" onclick="fillVerifyExample('https://salkhad-smart.github.io/partners/')">وصّلّي للشركاء</button>
           <button type="button" class="chip-btn" onclick="fillVerifyExample('https://qurayya-smart.github.io')">القريّا الذكي</button>
         </div>
         <div id="verify-result" class="verify-result" role="status" aria-live="polite"></div>
@@ -105,6 +108,7 @@
           <p class="branch-desc">الدليل الخدمي اليومي الشامل لمدينة صلخد: الصيدليات المناوبة، نبض المدينة، المواصلات، السوق المجاني، وأرقام الطوارئ.</p>
           <div class="branch-links">
             <a class="link-btn primary" href="https://salkhad-smart.github.io" target="_blank" rel="noopener">فتح التطبيق ↗</a>
+            <a class="link-btn partner-link" href="https://salkhad-smart.github.io/partners/" target="_blank" rel="noopener">بوابة وصّلّي للشركاء ↗</a>
             <a class="link-btn" href="https://t.me/salkhad_smart" target="_blank" rel="noopener">تليغرام</a>
             <a class="link-btn" href="https://www.facebook.com/share/1F5ZQKGcPS/" target="_blank" rel="noopener">فيسبوك</a>
             <a class="link-btn" href="https://github.com/salkhad-smart/salkhad-smart.github.io/releases/download/v1.0/salkhad-smart.apk" target="_blank" rel="noopener">تحميل APK</a>
@@ -142,6 +146,48 @@
           </div>
         </article>
       </div>
+    </section>
+
+    <section id="partners" class="section">
+      <div class="section-head">
+        <h2 class="section-title">بوابة وصّلّي للشركاء</h2>
+        <span class="section-sub">الخدمة الرسمية للمطاعم والمحلات ومكاتب التوصيل — تابعة لفرع MOJ-001</span>
+      </div>
+      <article class="partner-card">
+        <div class="partner-head">
+          <div class="partner-badges">
+            <span class="branch-id">MOJ-001 · PARTNERS</span>
+            <span class="status-pill status-active">موثّقة ونشطة ✓</span>
+          </div>
+          <div class="partner-url" dir="ltr">salkhad-smart.github.io/partners/</div>
+        </div>
+        <h3 class="partner-title">تطبيق ويب معزول لإدارة الطلبات والتوصيل بكل سهولة</h3>
+        <p class="partner-desc">
+          منصة مخصّصة لأصحاب المطاعم والمحلات التجارية ومكاتب التوصيل ضمن منظومة «صلخد الذكي»، تعمل بسرعة على إنترنت 3G بدون الحاجة لـ VPN وتتيح متابعة الطلبات لحظياً.
+        </p>
+        <div class="partner-features">
+          <div class="partner-feat">
+            <strong>لوحة معزولة وآمنة</strong>
+            <span>حساب مستقل لكل مطعم ومحل ومكتب توصيل لمتابعة الطلبات بدقة.</span>
+          </div>
+          <div class="partner-feat">
+            <strong>إشعارات فورية</strong>
+            <span>تنبيهات لحظية عند وصول أي طلب جديد لتسريع التجهيز والتوصيل.</span>
+          </div>
+          <div class="partner-feat">
+            <strong>إدارة المنيو والأسعار</strong>
+            <span>تعديل الأصناف والأسعار وتوافر الوجبات والمنتجات بضغطة زر.</span>
+          </div>
+          <div class="partner-feat">
+            <strong>أوقات دوام تلقائية</strong>
+            <span>فتح وإغلاق تلقائي حسب الدوام مع تعدد مكاتب التوصيل والتحويل الليلي.</span>
+          </div>
+        </div>
+        <div class="partner-actions">
+          <a class="btn btn-gold" href="https://salkhad-smart.github.io/partners/" target="_blank" rel="noopener">دخول الشركاء ↗</a>
+          <a class="btn btn-ghost" href="https://wa.me/963943805966?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D8%A5%D8%AF%D8%A7%D8%B1%D8%A9%20MOJ%20Tech%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D8%A8%D8%A7%D9%84%D8%A7%D9%86%D8%B6%D9%85%D8%A7%D9%85%20%D9%83%D8%B4%D8%B1%D9%8A%D9%83%20%D9%81%D9%8A%20%D8%A8%D9%88%D8%A7%D8%A8%D8%A9%20%D9%88%D8%B5%D9%91%D9%84%D9%91%D9%8A%20%D9%84%D9%84%D8%B4%D8%B1%D9%83%D8%A7%D8%A1." target="_blank" rel="noopener">انضم كشريك عبر واتساب 0943805966</a>
+        </div>
+      </article>
     </section>
 
     <section id="charter" class="section">
@@ -199,11 +245,11 @@
   <footer class="footer">
     <div class="container">
       <strong>MOJ Tech — مَوْج تِك</strong> · مبادرة آل حسين جمّول للحلول الذكية<br/>
-      جميع الحقوق محفوظة © 2026 · السجل الرسمي المعتمد: moj-tech.github.io
+      جميع الحقوق محفوظة © 2026 · السجل الرسمي المعتمد: moj-tech.github.io · الإصدار v1.0.2
     </div>
   </footer>
 
   <div id="moj-toast" class="toast" role="status" aria-live="polite"></div>
-  <script src="./app.js?v=1.0.1" defer></script>
+  <script src="./app.js?v=1.0.2" defer></script>
 </body>
 </html>
